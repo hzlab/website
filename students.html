@@ -26,6 +26,18 @@
 	<!-- Google Fonts-->
 	<link href="http://fonts.googleapis.com/css?family=Lato:400,300" rel="stylesheet" type="text/css">
 	<link href="http://fonts.googleapis.com/css?family=Open+Sans:400,300" rel="stylesheet" type="text/css">
+	<style>
+		.student-profile-card { display: flex; flex-direction: column; width: 100%; }
+		.student-profile-card > img { width: 100%; height: auto; aspect-ratio: 9 / 10; object-fit: cover; flex-shrink: 0; }
+		.student-profile-card > .panel-body { display: flex; flex-direction: column; flex: 1; }
+		.student-profile-card > .panel-body::before,
+		.student-profile-card > .panel-body::after { content: none; }
+		.student-profile-card .list-unstyled { margin-top: auto; margin-bottom: 0; padding-top: 20px; }
+		@media (min-width: 992px) {
+			.student-profile-row { display: flex; flex-wrap: wrap; }
+			.student-profile-row > .col-md-4 { display: flex; }
+		}
+	</style>
 </head>
 <body>
 		<div id="pre_header" class="visible-lg"></div>
@@ -203,18 +215,18 @@
 				</div>
 			</div>
 		</div>
-		<div class="container">
+		<div class="container student-profile-row">
 			<!-- <div class="row margin-vert-20"> -->
 				<div class="col-md-4">
-					<div class="panel panel-default" style="height: 900px">
+					<div class="panel panel-default student-profile-card">
 						<div class="panel-heading">
 							<h3 class="panel-title" style="text-align: center;"><b>Jianheng Zhou</b></h3>
 						</div>
-					<img src="assets/img/Jianheng.jpg">
+					<img src="assets/img/Jianheng.jpg" alt="Jianheng Zhou">
 					<div class="panel-body">
 					<p>I received my Bachelor's degree in Intelligent Science and Technology from the South China University of Technology and my Master's in Computer Control & Automation from Nanyang Technological University. </p>
 					<p>I am currently a PhD student at the Yong Loo Lin School of Medicine, National University of Singapore, supervised by Prof. Helen Zhou. My research focuses on AI decoding for Brain-Computer Interfaces (BCI), using deep learning models to process physiological signals and interpret brain activity.</p>
-					<p style="margin-bottom: 25px"></p>Outside of research, I enjoy playing ball sports—especially table tennis, badminton, and billiards—as well as unwinding with video games and anime in my free time</p>
+					<p>Outside of research, I enjoy playing ball sports—especially table tennis, badminton, and billiards—as well as unwinding with video games and anime in my free time</p>
 					<ul class="list-unstyled">
 						<li><i class="fa-envelope color-primary"></i>
 							<a href="mailto:zhoujianheng@u.nus.edu" style="color: #002b80"><u>zhoujianheng@u.nus.edu</u></a>
@@ -227,9 +239,9 @@
 
 
 					<div class="col-md-4">
-						<div class="panel panel-default" style="min-height: 900px">
+						<div class="panel panel-default student-profile-card">
 							<div class="panel-heading">
-								<h3 class="panel-title" style="text-align: center;"><b>Voon Hao Lew (PhD Student)</b></h3>
+								<h3 class="panel-title" style="text-align: center;"><b>Voon Hao Lew</b></h3>
 							</div>
 							<img src="assets/img/voonhao.jpg" alt="Voon Hao Lew">
 							<div class="panel-body">
@@ -237,9 +249,8 @@
 								<p>I currently hold a Bachelor of Psychological Science (Hons) from James Cook University. I also have a background in the biomedical sciences.</p>
 								<p>As the world grows to appreciate a more holistic view on health and wellbeing, I believe it is important to understand the interplay between the various domains of health. My research interest is in the interactions between physiological health and psychological health. I hope to learn more about the neural bases of various psychological disorders, as well as the effects of physical health and activity on mental health. I aspire to contribute to current efforts in combating mental health issues through research.</p>
 								<p style="margin-bottom: 0px">Outside of work, I enjoy playing computer games, making music, and watching television shows. I also enjoy finding new ways to keep things neat, organized, and minimalistic.</p>
-								<br>
 								<ul class="list-unstyled">
-										<li><i class="fa-envelope color-primary"></i><a href="mailto:voonhao.lew@nus.edu.sg" style="color: #002b80"><u>voonhao.lew@nus.edu.sg</u></a></li><br>
+										<li><i class="fa-envelope color-primary"></i><a href="mailto:voonhao.lew@nus.edu.sg" style="color: #002b80"><u>voonhao.lew@nus.edu.sg</u></a></li>
 								</ul>
 							</div>
 						</div>
