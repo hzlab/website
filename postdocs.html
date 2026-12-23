@@ -24,6 +24,28 @@
 	<!-- Google Fonts-->
 	<link href="http://fonts.googleapis.com/css?family=Lato:400,300" rel="stylesheet" type="text/css">
 	<link href="http://fonts.googleapis.com/css?family=Open+Sans:400,300" rel="stylesheet" type="text/css">
+	<style>
+		.scientist-profiles {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+		}
+		.scientist-profiles > .col-md-4 { display: flex; }
+		.scientist-profiles .panel, .scientist-profiles .panel-body {
+			display: flex;
+			flex-direction: column;
+			flex: 1;
+			min-width: 0;
+		}
+		.scientist-profiles .panel > img { width: 100%; height: auto; }
+		.scientist-profiles .list-unstyled { margin: auto 0 0; padding-top: 10px; overflow-wrap: anywhere; }
+		@media (max-width: 991px) {
+			.scientist-profiles > .col-md-4 { width: 100%; }
+		}
+		@media (min-width: 992px) and (max-width: 1100px) {
+			.scientist-profiles .panel-title { font-size: 18px; }
+		}
+	</style>
 </head>
 <body>
 	<div id="pre_header" class="visible-lg"></div>
@@ -233,10 +255,7 @@
 				<!-- Main Column -->
 				<h2 style="text-align: center;"><b>Research Scientists</b></h2>
 				<br>
-				<!-- End Main Column -->
-		
-			
-		
+				<div class="scientist-profiles">
 				<div class="col-md-4">
 					<!-- Recent Posts -->
 					<div class="panel panel-default">
@@ -245,7 +264,7 @@
 						</div>
 						<img class="rotate" src="assets/img/niousha.jpg">        
 						<div class="panel-body">
-							<p style="margin-bottom: 248px">My current research focuses on predictive modeling using brain structure and function, emphasizing reproducible and sustainable AI algorithms to inform clinical outcomes. I am investigating the biological mechanisms that enhance the performance of these predictive models. As a research fellow in Dr. Zhou's lab, I am responsible for developing new multimodal predictive models that are generalizable and sustainable, with the potential to translate into clinical practice to improve diagnosis and intervention. Additionally, I am managing a project to create a global brain database that integrates data from diverse populations.</a></p>
+							<p>My current research focuses on predictive modeling using brain structure and function, emphasizing reproducible and sustainable AI algorithms to inform clinical outcomes. I am investigating the biological mechanisms that enhance the performance of these predictive models. As a research fellow in Dr. Zhou's lab, I am responsible for developing new multimodal predictive models that are generalizable and sustainable, with the potential to translate into clinical practice to improve diagnosis and intervention. Additionally, I am managing a project to create a global brain database that integrates data from diverse populations.</p>
 							<ul class="list-unstyled">
 								<li><i class="fa-envelope color-primary"></i><a href="mailto:tang.xy@nus.edu.sg" style="color: #002b80"><u>newsha_d@nus.edu.sg</u></a></li>
 							</ul>
@@ -264,12 +283,10 @@
 						<div class="panel-body">
 							<p>I graduated with a B.Sc. (Hons) in Biological Sciences under the CN Yang Scholars' Programme in Nanyang Technological University in 2019.</p>
 							<p>I am interested in using multimodal neuroimaging to investigate the changes in structural and functional brain networks associated with neuropsychiatric disorders, in particular dementia.</p>
-							 <p style="margin-bottom: 287px">In my spare time, I enjoy reading and solving puzzles.</p>
-							 <div class="email-container">
+							 <p>In my spare time, I enjoy reading and solving puzzles.</p>
 							<ul class="list-unstyled">
 								<li><i class="fa-envelope color-primary"></i><a href="mailto:thuantinh.nguyen@u.nus.edu" style="color: #002b80"><u>thuantinh.nguyen@u.nus.edu</u></a></li>
 							</ul>
-							 </div>
 						</div>
 					</div>
 				</div>
@@ -287,34 +304,33 @@
 								processes, and contextual descriptions. The objective is to learn powerful and generalizable
 								representations that can be applied to a wide range of downstream neuroscientific tasks,
 								ultimately ushering in a new era of AI-driven neuroscience.</p>
-							<p style="margin-bottom: 115px">I obtained my PhD from Northwestern University and my Master's degree from the
+							<p>I obtained my PhD from Northwestern University and my Master's degree from the
 								University of Washington. During my doctoral studies, I developed an in-depth
 								understanding of computer vision, multi-modal learning, embodied AI, and vision-language
 								models. I also have significant experience in tackling real-world vision challenges, such as
 								temporal action localization, anomaly detection, and medical image analysis.</p>
-							 <div class="email-container">
 							<ul class="list-unstyled">
 								<li><i class="fa-envelope color-primary"></i><a href="mailto:jianxiong.zhou@nus.edu.sg" style="color: #002b80"><u>jianxiong.zhou@nus.edu.sg</u></a></li>
 							</ul>
-							 </div>
 						</div>
 					</div>
 				</div>
 				<div class="col-md-4">
-					<div class="panel panel-default" style="height: 830px">
+					<div class="panel panel-default">
 					<div class="panel-heading">
-						<h3 class="panel-title" style="text-align: center;"><b>Dr.Zijian Dong</b></h3>
+						<h3 class="panel-title" style="text-align: center;"><b>Dr. Zijian Dong</b></h3>
 					</div>
 					<img src="assets/img/Zijian_new.jpg">
 					<div class="panel-body">
 						<p>My research interests center on building brain foundation models, brain encoding and decoding, and the theory and methods of general representation learning.</p>
 						<p>I obtained my Ph.D. in Electrical and Computer Engineering from the National University of Singapore, where I was advised by Dr. Helen Zhou. Before that, I received my B.Eng. in Biomedical Engineering from Beihang University. I was also a visiting scholar at Columbia University and a research intern at United Imaging Intelligence.</p>
-						<p style="margin-bottom: 15px">Outside of research, I enjoy petting my cat, traveling, photography, and tennis.</p>
+						<p>Outside of research, I enjoy petting my cat, traveling, photography, and tennis.</p>
 						<ul class="list-unstyled">
 						<li><i class="fa-envelope color-primary"></i><a href="mailto:zijian_dong@nus.edu.sg" style="color: #002b80"><u>zijian_dong@nus.edu.sg</u></a></li>
 						</ul>
 					</div>
 					</div>
+				</div>
 				</div>
 			</div>
 		</div>
